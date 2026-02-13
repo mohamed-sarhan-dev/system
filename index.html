@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart POS System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Smart POS</h2>
+    <ul>
+      <li class="active">Dashboard</li>
+      <li>المبيعات</li>
+      <li>المنتجات</li>
+      <li>الفواتير</li>
+      <li>التقارير</li>
+      <li>الإعدادات</li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Top Bar -->
+    <header class="topbar">
+      <h1>لوحة التحكم</h1>
+      <div class="user">👤 Admin</div>
+    </header>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="stat">
+        <h3>إجمالي المبيعات</h3>
+        <p>125,000 ج.م</p>
+      </div>
+      <div class="stat">
+        <h3>عدد الطلبات</h3>
+        <p>320</p>
+      </div>
+      <div class="stat">
+        <h3>المنتجات</h3>
+        <p>85</p>
+      </div>
+      <div class="stat">
+        <h3>العملاء</h3>
+        <p>140</p>
+      </div>
+    </section>
+
+    <!-- Sales Table -->
+    <section class="table-section">
+      <h2>آخر العمليات</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>رقم الفاتورة</th>
+            <th>العميل</th>
+            <th>المبلغ</th>
+            <th>الحالة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#1023</td>
+            <td>أحمد علي</td>
+            <td>450 ج.م</td>
+            <td class="paid">مدفوع</td>
+          </tr>
+          <tr>
+            <td>#1024</td>
+            <td>محمد حسن</td>
+            <td>780 ج.م</td>
+            <td class="pending">معلّق</td>
+          </tr>
+          <tr>
+            <td>#1025</td>
+            <td>سارة محمود</td>
+            <td>320 ج.م</td>
+            <td class="paid">مدفوع</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>
